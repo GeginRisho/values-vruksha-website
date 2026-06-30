@@ -355,6 +355,12 @@ header.scrolled .nav-logo {
   color: var(--text-white);
 }
 
+/* Fix inner page hero/page headings color and contrast */
+.premium-hero .container > h1 {
+  color: #FFFFFF !important;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
 .hero-bg-blobs {
   position: absolute;
   inset: 0;
