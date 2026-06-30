@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <!-- Blue Circular Base Ring (Open at top) -->
+  <path d="M 40,85 A 65,65 0 1,0 160,85" 
+        fill="none" 
+        stroke="#0000d6" 
+        stroke-width="20" 
+        stroke-linecap="square" />
+
+  <!-- Green Vruksha (Double V/Leaf Structure) -->
+  <!-- Left Green Arm -->
+  <path d="M 100,178 L 33,48 H 70 L 100,105 Z" fill="#4caf50" />
+  <!-- Right Green Arm -->
+  <path d="M 100,178 L 167,48 H 130 L 100,105 Z" fill="#4caf50" />
+
+  <!-- Pink Human Silhouette (Empowerment / Raised Arms) -->
+  <!-- Body/Torso & Arms -->
+  <path d="M 100,135 L 75,80 L 60,40 L 80,40 L 100,85 L 120,40 L 140,40 L 125,80 Z" fill="#e91e63" />
+  
+  <!-- Yellow Head (Success / Sun) -->
+  <circle cx="100" cy="22" r="14" fill="#ffeb3b" />
+</svg>
