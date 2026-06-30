@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Leadership Team — Values Vruksha Private Limited</title>
+  
+  <meta name="description" content="Meet the leadership at Values Vruksha Private Limited. Read profiles of our Directors & Co-founders, Sundaramoorthy Alagarsamy and Arunkumar Selvam.">
+  <meta name="keywords" content="Values Vruksha directors, Sundaramoorthy Alagarsamy, Arunkumar Selvam, Co-founders Chennai">
+
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Custom style overrides for the Team profiles to ensure premium layout */
+    .director-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .director-card {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--border-radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition-normal);
+    }
+    .director-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-premium);
+      border-color: rgba(197, 168, 128, 0.4);
+    }
+    .director-image {
+      width: 100%;
+      height: 380px;
+      overflow: hidden;
+      position: relative;
+      border-bottom: 2px solid var(--accent);
+    }
+    .director-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+      transition: var(--transition-slow);
+    }
+    .director-card:hover .director-image img {
+      transform: scale(1.04);
+    }
+    .director-info {
+      padding: 30px;
+    }
+    .director-name {
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    .director-title {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .director-bio {
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+    .director-stat {
+      border-top: 1px dashed var(--border-rule);
+      padding-top: 16px;
+      margin-top: 16px;
+      font-size: 0.88rem;
+      color: var(--text-dark);
+      font-weight: 500;
+      display: flex;
+      justify-content: space-between;
+    }
+    .director-socials {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 768px) {
+      .director-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .director-image {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">Values <em>Vruksha</em></div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.svg" alt="Values Vruksha Logo">
+        <span>Values Vruksha</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="training.html" class="nav-link">Training</a></li>
+        <li><a href="placement.html" class="nav-link">Placement</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="mou.html" class="nav-link">MoUs</a></li>
+        <li><a href="team.html" class="nav-link active">Team</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Book Consultation</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="premium-hero" style="padding: 150px 0 80px;">
+    <div class="hero-bg-blobs">
+      <div class="blob blob-1" style="background-color: var(--secondary); opacity: 0.1;"></div>
+    </div>
+    <div class="hero-particle-overlay"></div>
+    <div class="container" style="text-align: center;">
+      <span class="mono" data-aos="fade-up">OUR LEADERSHIP</span>
+      <h1 data-aos="fade-up" data-aos-delay="100" style="margin-top: 15px;">Meet Our <em>Directors</em></h1>
+      <p class="lede" data-aos="fade-up" data-aos-delay="200" style="margin: 20px auto 0; max-width: 600px; color: rgba(255, 255, 255, 0.8);">Experienced consultants and professional trainers driving financial discipline and career readiness across India.</p>
+    </div>
+  </section>
+
+  <!-- Directors Section -->
+  <section>
+    <div class="container">
+      <div class="director-grid">
+        
+        <!-- Director 1 -->
+        <div class="director-card" data-aos="fade-right">
+          <div class="director-image">
+            <img src="assets/director_sundaramoorthy.png" alt="Sundaramoorthy Alagarsamy">
+          </div>
+          <div class="director-info">
+            <h3 class="director-name">Sundaramoorthy Alagarsamy</h3>
+            <span class="director-title">Director & Co-Founder</span>
+            <p class="director-bio">A seasoned financial strategist with extensive expertise in corporate accounting systems, direct tax audits, and compliance planning. Sundaramoorthy manages consulting scopes for our corporate clients across India, advising startups and MSMEs on corporate structure setup and tax assessments.</p>
+            <div class="director-stat">
+              <span>Core Expertise:</span>
+              <span style="color: var(--secondary); font-weight: 700;">Direct Tax & ROC Consulting</span>
+            </div>
+            <div class="director-stat" style="border-top: none; padding-top: 8px; margin-top: 0;">
+              <span>Professional Experience:</span>
+              <span style="color: var(--secondary); font-weight: 700;">12+ Years</span>
+            </div>
+            <div class="director-socials">
+              <a href="https://www.linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="mailto:valuesvruksha@gmail.com" class="social-btn" aria-label="Send Email"><i class="far fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Director 2 -->
+        <div class="director-card" data-aos="fade-left">
+          <div class="director-image">
+            <img src="assets/director_arunkumar.png" alt="Arunkumar Selvam">
+          </div>
+          <div class="director-info">
+            <h3 class="director-name">Arunkumar Selvam</h3>
+            <span class="director-title">Director & Co-Founder</span>
+            <p class="director-bio">An expert compliance advisor and master trainer leading our training and development practices. Arunkumar designs academic curriculums and manages our 20+ active MoU relationships, ensuring that our training pipelines produce candidates fully prepared for placement absorption.</p>
+            <div class="director-stat">
+              <span>Core Expertise:</span>
+              <span style="color: var(--secondary); font-weight: 700;">Indirect Tax & Academic Connect</span>
+            </div>
+            <div class="director-stat" style="border-top: none; padding-top: 8px; margin-top: 0;">
+              <span>Professional Experience:</span>
+              <span style="color: var(--secondary); font-weight: 700;">10+ Years</span>
+            </div>
+            <div class="director-socials">
+              <a href="https://www.linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+              <a href="mailto:valuesvruksha@gmail.com" class="social-btn" aria-label="Send Email"><i class="far fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="nav-logo" style="margin-bottom: 20px;">
+          <img src="assets/logo.svg" alt="Values Vruksha Logo">
+          <span style="color: var(--text-white);">Values Vruksha</span>
+        </a>
+        <p>Values Vruksha Private Limited is a professionally managed consulting, advisory, and corporate training provider. We deliver accounting, taxation, and career integration support.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://twitter.com" target="_blank" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Corporate Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#accounting">Accounting & Bookkeeping</a></li>
+          <li><a href="services.html#taxation">GST & Indirect Tax</a></li>
+          <li><a href="services.html#taxation">Income Tax return filing</a></li>
+          <li><a href="services.html#cfo">Virtual CFO Advisory</a></li>
+          <li><a href="services.html#secretarial">ROC Secretarial filings</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Academy Links</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Course Catalog</a></li>
+          <li><a href="placement.html">Hiring Partners</a></li>
+          <li><a href="placement.html#process">Placement Process</a></li>
+          <li><a href="mou.html">Academic MoU Details</a></li>
+          <li><a href="gallery.html">Workshops Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Join our newsletter for professional finance updates.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Professional Email" aria-label="Email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>CIN: U74999TN2018PTC121094 | ISO 9001:2015 Certified | &copy; 2026 Values Vruksha Pvt. Ltd. All rights reserved.</p>
+      <p>Official Website: <a href="https://www.valuesvruksha.in" target="_blank">www.valuesvruksha.in</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating Shortcuts -->
+  <div class="floating-actions">
+    <a href="https://wa.me/917010097056" target="_blank" class="float-btn float-whatsapp" aria-label="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+917010097056" class="float-btn float-call" aria-label="Call Us"><i class="fas fa-phone-alt"></i></a>
+    <a href="mailto:valuesvruksha@gmail.com" class="float-btn float-email" aria-label="Email Us"><i class="far fa-envelope"></i></a>
+    <button class="float-btn float-back-to-top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      easing: 'ease-out-quad'
+    });
+  </script>
+</body>
+</html>

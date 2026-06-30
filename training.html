@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Programs — Values Vruksha Private Limited</title>
+  
+  <meta name="description" content="Discover our practical training programs: GST Practical Training, Tally Prime, MS Excel for Finance, Python Machine Learning, Data Science, and Soft Skills.">
+  <meta name="keywords" content="GST training Chennai, Tally Prime course, Advanced Excel course, Python Machine Learning, Data Science training, Soft skills">
+
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">Values <em>Vruksha</em></div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/logo.svg" alt="Values Vruksha Logo">
+        <span>Values Vruksha</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="training.html" class="nav-link active">Training</a></li>
+        <li><a href="placement.html" class="nav-link">Placement</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="mou.html" class="nav-link">MoUs</a></li>
+        <li><a href="team.html" class="nav-link">Team</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Book Consultation</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="premium-hero" style="padding: 150px 0 80px;">
+    <div class="hero-bg-blobs">
+      <div class="blob blob-1" style="background-color: var(--secondary); opacity: 0.1;"></div>
+    </div>
+    <div class="hero-particle-overlay"></div>
+    <div class="container" style="text-align: center;">
+      <span class="mono" data-aos="fade-up">SKILL DEVELOPMENT</span>
+      <h1 data-aos="fade-up" data-aos-delay="100" style="margin-top: 15px;">Professional <em>Training Catalogue</em></h1>
+      <p class="lede" data-aos="fade-up" data-aos-delay="200" style="margin: 20px auto 0; max-width: 600px; color: rgba(255, 255, 255, 0.8);">Practical, hands-on certification cohorts designed to build employability skills and bridge the academia-to-career gap.</p>
+    </div>
+  </section>
+
+  <!-- Training Search & Filter Section -->
+  <section style="padding-bottom: 50px;">
+    <div class="container">
+      <div style="background-color: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--border-radius-md); padding: 30px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 20px; margin-bottom: 40px;" data-aos="fade-up">
+        
+        <!-- Search Input -->
+        <div style="position: relative;">
+          <input type="text" id="course-search" class="form-control" placeholder="Search for courses (e.g. GST, Excel, Python)..." style="padding-left: 45px; border-radius: 4px; height: 50px;">
+          <i class="fas fa-search" style="position: absolute; left: 18px; top: 18px; color: var(--text-muted); font-size: 1.1rem;"></i>
+        </div>
+
+        <!-- Filter Tab Buttons -->
+        <div class="training-filters" style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button class="filter-btn active" data-filter="all">All Modules</button>
+          <button class="filter-btn" data-filter="accounting">Accounting & Tax</button>
+          <button class="filter-btn" data-filter="tech">Tech & AI</button>
+          <button class="filter-btn" data-filter="business">Business & Finance</button>
+          <button class="filter-btn" data-filter="skills">Employability & Soft Skills</button>
+        </div>
+      </div>
+
+      <!-- Courses Grid -->
+      <div class="card-grid" id="courses-grid" data-aos="fade-up">
+        
+        <!-- Course: CAP -->
+        <div class="premium-card course-card" data-category="accounting">
+          <div class="card-icon"><i class="fas fa-user-check"></i></div>
+          <h3>Certified Accounting Professional</h3>
+          <p>Master corporate bookkeeping, ledger finalizations, and financial statements preparation.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Certified Accounting Professional"
+                    data-course-duration="6 Weeks (40 Hours)"
+                    data-course-syllabus="Double Entry Bookkeeping Fundamentals;Ledger Adjustments & Trial Balance;Finalization of P&L and Balance Sheet;Bank & Cash reconciliations;MIS Report creation and analysis">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: GST -->
+        <div class="premium-card course-card" data-category="accounting">
+          <div class="card-icon"><i class="fas fa-file-invoice"></i></div>
+          <h3>GST Practical Training</h3>
+          <p>Hands-on return filing, e-way billing, e-invoicing, and handling GST statutory audits.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="GST Practical Training"
+                    data-course-duration="4 Weeks (30 Hours)"
+                    data-course-syllabus="GST Registrations & Eligibility;GSTR-1 & GSTR-3B filings;E-Way bill & E-Invoicing portals;Input Tax Credit reconciliation;Annual returns GSTR-9/9C;Notice handling & replies">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Income Tax -->
+        <div class="premium-card course-card" data-category="accounting">
+          <div class="card-icon"><i class="fas fa-calculator"></i></div>
+          <h3>Income Tax Practical Training</h3>
+          <p>Learn TDS compliance, individual & corporate ITR filing, notice handling, and tax optimization.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Income Tax Practical Training"
+                    data-course-duration="4 Weeks (30 Hours)"
+                    data-course-syllabus="Income Tax slab rates & deductions;ITR-1, ITR-2, ITR-4 filing procedures;TDS return filing & Certificate generations;PAN & TAN registrations;Tax assessment processes & appeals">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Tally Prime -->
+        <div class="premium-card course-card" data-category="accounting">
+          <div class="card-icon"><i class="fas fa-desktop"></i></div>
+          <h3>Tally Prime with GST</h3>
+          <p>Industry-standard accounting software training covering stock management and GST entries.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Tally Prime with GST"
+                    data-course-duration="6 Weeks (40 Hours)"
+                    data-course-syllabus="Tally Company Creation & Ledgers;Inventory & Stock Journal adjustments;GST transaction entries;Bank Reconciliation statement (BRS);Statutory report exports (GSTR models)">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Payroll -->
+        <div class="premium-card course-card" data-category="accounting">
+          <div class="card-icon"><i class="fas fa-users-cog"></i></div>
+          <h3>Payroll Management</h3>
+          <p>Manage salary processing, PF, ESI compliance, and Form 16 employee generations.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Payroll Management"
+                    data-course-duration="3 Weeks (20 Hours)"
+                    data-course-syllabus="Attendance tracking & salary parameters;EPF & ESI deductions & online filing;Professional tax structures;Form 16 generations & payroll checks;Labour compliance guidelines">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Excel for Finance -->
+        <div class="premium-card course-card" data-category="tech">
+          <div class="card-icon"><i class="fas fa-file-excel"></i></div>
+          <h3>MS Excel for Finance</h3>
+          <p>Formulas, pivot tables, financial planning charts, and budgeting models.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="MS Excel for Finance"
+                    data-course-duration="4 Weeks (30 Hours)"
+                    data-course-syllabus="Advanced formula tools (XLOOKUP, SUMIFS);Pivot tables & dashboards;Financial model creations;Sensitivity & What-if analysis;Data sorting, filters, & cleanups">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Data Science -->
+        <div class="premium-card course-card" data-category="tech">
+          <div class="card-icon"><i class="fas fa-database"></i></div>
+          <h3>Data Science & AI</h3>
+          <p>Introduction to Python basics, data structures, SQL queries, and predictive dashboards.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Data Science & AI"
+                    data-course-duration="8 Weeks (60 Hours)"
+                    data-course-syllabus="Python coding syntax;SQL database management;Pandas & NumPy data manipulation;Data visualization libraries (Matplotlib, Seaborn);AI overview & model concepts">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Machine Learning -->
+        <div class="premium-card course-card" data-category="tech">
+          <div class="card-icon"><i class="fas fa-brain"></i></div>
+          <h3>Machine Learning with Python</h3>
+          <p>Model creation, classification algorithms, regression systems, and data pre-processing.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Machine Learning with Python"
+                    data-course-duration="8 Weeks (60 Hours)"
+                    data-course-syllabus="Supervised learning classification;Regression models & projections;Feature engineering & data scaling;Model evaluation (Accuracy, F1 metrics);Scikit-Learn algorithms deployment">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Entrepreneurship -->
+        <div class="premium-card course-card" data-category="business">
+          <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3>Entrepreneurship Program</h3>
+          <p>Formulate business plans, raise capital, de-risk operations, and manage corporate registrations.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Entrepreneurship Training Program"
+                    data-course-duration="4 Weeks (30 Hours)"
+                    data-course-syllabus="Business plan modeling & pitch decks;Legal registration types (Pvt Ltd, LLP);Funding cycles (Debt vs Equity);Working capital budget tracking;GST and ROC compliance setup">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Banking & Finance -->
+        <div class="premium-card course-card" data-category="business">
+          <div class="card-icon"><i class="fas fa-university"></i></div>
+          <h3>Banking & Finance</h3>
+          <p>Retail bank accounting, loan processes, trade finance, and corporate working capital.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Banking & Finance"
+                    data-course-duration="4 Weeks (30 Hours)"
+                    data-course-syllabus="Commercial banking structures;KYC, Anti-money laundering compliance;Working capital loan products;Letter of credit (LC) & Trade Finance;Asset-Liability management basics">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Stock Market -->
+        <div class="premium-card course-card" data-category="business">
+          <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
+          <h3>Stock Market & Investments</h3>
+          <p>Learn mutual funds, equity trading, investment risks, and personal tax planning models.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Stock Market & Investment Basics"
+                    data-course-duration="3 Weeks (20 Hours)"
+                    data-course-syllabus="Stock exchange structures (NSE/BSE);Fundamental & Technical analysis intro;Mutual funds & index tracker portfolios;Risk profiles and diversifications;Personal income tax planning methods">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Employability Skills -->
+        <div class="premium-card course-card" data-category="skills">
+          <div class="card-icon"><i class="fas fa-address-card"></i></div>
+          <h3>Employability Skills</h3>
+          <p>Create clean professional resumes, clear corporate aptitude tests, and master interview attire.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Employability Skills"
+                    data-course-duration="2 Weeks (15 Hours)"
+                    data-course-syllabus="ATS-friendly resume structure;Logical & quantitative aptitude tests;Self-presentation & groomings;Job application techniques (LinkedIn, portals)">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Soft Skills -->
+        <div class="premium-card course-card" data-category="skills">
+          <div class="card-icon"><i class="fas fa-comments"></i></div>
+          <h3>Soft Skills & Communication</h3>
+          <p>Professional email writing, active listening, presentation techniques, and conflict resolution.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Soft Skills & Communication"
+                    data-course-duration="3 Weeks (20 Hours)"
+                    data-course-syllabus="Corporate email writing structures;Public speaking & presenting;Team coordination & empathy;Active listening & message processing;Conflict handling strategies">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Interview Prep -->
+        <div class="premium-card course-card" data-category="skills">
+          <div class="card-icon"><i class="fas fa-id-badge"></i></div>
+          <h3>Interview Preparation</h3>
+          <p>One-on-one mock HR interviews, technical finance tests, and group discussions.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Interview Preparation"
+                    data-course-duration="2 Weeks (15 Hours)"
+                    data-course-syllabus="One-on-one mock technical interviews;Group discussion (GD) tips & tricks;Corporate dressing & body language;Salary negotiation conversations;HR situational question training">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Course: Corporate Readiness -->
+        <div class="premium-card course-card" data-category="skills">
+          <div class="card-icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Corporate Readiness</h3>
+          <p>Understand professional reporting structures, corporate tools, and security norms.</p>
+          <div style="margin-top: 20px;">
+            <button class="btn btn-primary btn-enroll-details" 
+                    data-course-title="Corporate Readiness Programs"
+                    data-course-duration="2 Weeks (15 Hours)"
+                    data-course-syllabus="Reporting lines & office etiquettes;Collaboration tools (Slack, Teams, Sheets);Data security & confidentiality guidelines;Task management & time logging;Adapting to corporate hierarchies">
+              View Details <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Our Training Section -->
+  <section class="section-dark" style="background: radial-gradient(circle at center, var(--primary-light), var(--bg-dark));">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up" style="margin: 0 auto 50px; text-align: center;">
+        <span class="mono" style="color: var(--accent);">Why Us</span>
+        <h2>Why Our Training Model Works</h2>
+      </div>
+      
+      <div class="card-grid">
+        <div class="premium-card glass-panel-dark" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-icon"><i class="fas fa-tasks"></i></div>
+          <h4>Practical & Hands-On</h4>
+          <p style="font-size: 0.9rem; color: rgba(255,255,255,0.7); margin-bottom: 0;">We bypass dry theories. Students fill actual mock GST, TDS, and ledger entries inside realistic corporate scenarios.</p>
+        </div>
+        
+        <div class="premium-card glass-panel-dark" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h4>Expert Mentorship</h4>
+          <p style="font-size: 0.9rem; color: rgba(255,255,255,0.7); margin-bottom: 0;">Our modules are delivered by active chartered accountants, GST practitioners, and IT advisors.</p>
+        </div>
+        
+        <div class="premium-card glass-panel-dark" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-icon"><i class="fas fa-handshake"></i></div>
+          <h4>Direct Placements link</h4>
+          <p style="font-size: 0.9rem; color: rgba(255,255,255,0.7); margin-bottom: 0;">Every cohort feeds directly into our recruitment pipelines with our 100+ business clients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Course Details Modal -->
+  <div id="course-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-course-title" class="modal-title">Course Details</h3>
+        <button class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 15px; border-bottom: 1px solid var(--border-rule); margin-bottom: 20px;">
+          <h4 style="margin-bottom: 0; color: var(--secondary);"><i class="far fa-clock"></i> Course Duration:</h4>
+          <span id="modal-course-duration" style="font-weight: 700; color: var(--primary); font-family: 'IBM Plex Mono', monospace;">N/A</span>
+        </div>
+        
+        <h4 style="color: var(--primary);"><i class="fas fa-list-ul"></i> Key Syllabus Modules:</h4>
+        <ul id="modal-course-syllabus" class="card-features" style="border-top: none; padding-top: 0; margin-top: 10px; margin-bottom: 30px;">
+          <!-- Populated dynamically via JS -->
+        </ul>
+
+        <div style="background-color: var(--bg-light); border: 1px solid var(--border-light); border-radius: var(--border-radius-sm); padding: 24px;">
+          <h4 style="color: var(--primary); margin-bottom: 15px;"><i class="fas fa-edit"></i> Request Information & Enroll</h4>
+          <form id="modal-enroll-form" action="mailto:valuesvruksha@gmail.com" method="GET">
+            <input type="hidden" name="subject" value="Course Enrollment Query">
+            <div class="form-group">
+              <label for="enroll-name">Your Full Name</label>
+              <input type="text" id="enroll-name" class="form-control" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="enroll-email">Your Email Address</label>
+              <input type="email" id="enroll-email" class="form-control" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Enrollment Enquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="nav-logo" style="margin-bottom: 20px;">
+          <img src="assets/logo.svg" alt="Values Vruksha Logo">
+          <span style="color: var(--text-white);">Values Vruksha</span>
+        </a>
+        <p>Values Vruksha Private Limited is a professionally managed consulting, advisory, and corporate training provider. We deliver accounting, taxation, and career integration support.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://twitter.com" target="_blank" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Corporate Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#accounting">Accounting & Bookkeeping</a></li>
+          <li><a href="services.html#taxation">GST & Indirect Tax</a></li>
+          <li><a href="services.html#taxation">Income Tax return filing</a></li>
+          <li><a href="services.html#cfo">Virtual CFO Advisory</a></li>
+          <li><a href="services.html#secretarial">ROC Secretarial filings</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Academy Links</h4>
+        <ul class="footer-links">
+          <li><a href="training.html">Course Catalog</a></li>
+          <li><a href="placement.html">Hiring Partners</a></li>
+          <li><a href="placement.html#process">Placement Process</a></li>
+          <li><a href="mou.html">Academic MoU Details</a></li>
+          <li><a href="gallery.html">Workshops Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Join our newsletter for professional finance updates.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Professional Email" aria-label="Email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>CIN: U74999TN2018PTC121094 | ISO 9001:2015 Certified | &copy; 2026 Values Vruksha Pvt. Ltd. All rights reserved.</p>
+      <p>Official Website: <a href="https://www.valuesvruksha.in" target="_blank">www.valuesvruksha.in</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating Shortcuts -->
+  <div class="floating-actions">
+    <a href="https://wa.me/917010097056" target="_blank" class="float-btn float-whatsapp" aria-label="WhatsApp Chat"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+917010097056" class="float-btn float-call" aria-label="Call Us"><i class="fas fa-phone-alt"></i></a>
+    <a href="mailto:valuesvruksha@gmail.com" class="float-btn float-email" aria-label="Email Us"><i class="far fa-envelope"></i></a>
+    <button class="float-btn float-back-to-top" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+  </div>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      easing: 'ease-out-quad'
+    });
+  </script>
+</body>
+</html>
